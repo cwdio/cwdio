@@ -41,6 +41,8 @@ Requires 64-bit Windows 10 or 11. For Linux x86-64 there is a `.deb` and an `.rp
 
 - Navigate a panel and the terminal follows; type `cd` and the panel follows. Each folder tab keeps its
   own terminals, and an SSH shell works the same way.
+- Run Claude Code, Codex or another coding agent beside your files. A list shows which one is waiting for you,
+  and what it changed.
 - Search by name instantly, or inside files, skipping what your `.gitignore` already lists. Results are
   real rows: copy, move, rename or delete straight from them.
 - Open an SFTP or FTP server and work in it like a local drive, with a real SSH shell on the same
